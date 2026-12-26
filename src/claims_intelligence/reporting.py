@@ -304,16 +304,16 @@ DASHBOARD_TEMPLATE = r"""<!doctype html>
   <main class="shell">
     <section class="hero" id="overview">
       <div class="hero-copy">
-        <div class="eyebrow">Medicare-style payer analytics platform</div>
-        <h1>Claims, risk, utilization, and intervention intelligence.</h1>
-        <p class="subtitle">A deployable analytics product for PMPM trend, high-cost members, readmissions, provider outliers, FWA review, and HCC/RAF-style risk operations.</p>
+        <div class="eyebrow">Synthetic Medicare-style data</div>
+        <h1>Healthcare claims dashboard</h1>
+        <p class="subtitle">Covers cost per member per month (PMPM), high-cost members, readmissions, unusual providers and claims to review for fraud, waste or abuse (FWA). All records are synthetic.</p>
         <div class="hero-actions">
           <a class="links primary" href="#queues">Open Work Queues</a>
           <a class="links chip" href="#governance">View Governance</a>
         </div>
       </div>
       <div class="panel">
-        <h3>Portfolio Scope</h3>
+        <h3>What the data covers</h3>
         <div id="riskChart" class="chart"></div>
       </div>
     </section>
@@ -321,8 +321,8 @@ DASHBOARD_TEMPLATE = r"""<!doctype html>
     <section class="section">
       <div class="section-head">
         <div>
-          <h2>Financial And Utilization Trend</h2>
-          <p>PMPM and utilization signals for executive review and care management planning.</p>
+          <h2>Cost and use of services</h2>
+          <p>Monthly cost per member and the number of services used.</p>
         </div>
       </div>
       <div class="grid two">
@@ -334,11 +334,11 @@ DASHBOARD_TEMPLATE = r"""<!doctype html>
       <div class="section-head">
         <div>
           <h2>Provider Performance</h2>
-          <p>Peer benchmarking for cost, utilization, quality, and intervention prioritization.</p>
+          <p>Providers compared by cost, use of services and quality.</p>
         </div>
       </div>
       <div class="grid two">
-        <article class="panel"><h3>Cost vs Utilization Outlier Matrix</h3><div id="providerChart" class="chart"></div></article>
+        <article class="panel"><h3>Cost and use of services by provider</h3><div id="providerChart" class="chart"></div></article>
         <article class="panel">
           <h3>Provider Scorecard</h3>
           <div class="toolbar"><input id="providerSearch" type="search" placeholder="Search provider, specialty, action"><button data-export="providerTable">Export CSV</button></div>
@@ -349,8 +349,8 @@ DASHBOARD_TEMPLATE = r"""<!doctype html>
     <section class="section" id="queues">
       <div class="section-head">
         <div>
-          <h2>Operational Work Queues</h2>
-          <p>High-cost member, readmission, and payment-integrity queues with local triage actions.</p>
+          <h2>Lists to review</h2>
+          <p>High-cost members, readmissions and unusual claims, sorted by priority.</p>
         </div>
       </div>
       <div class="grid">
@@ -375,7 +375,7 @@ DASHBOARD_TEMPLATE = r"""<!doctype html>
       <div class="section-head">
         <div>
           <h2>HCC/RAF Risk Adjustment</h2>
-          <p>Risk segmentation and suspected documentation gap prioritization.</p>
+          <p>Members grouped by risk score, with possible gaps in their records.</p>
         </div>
       </div>
       <article class="panel">
@@ -387,7 +387,7 @@ DASHBOARD_TEMPLATE = r"""<!doctype html>
       <div class="section-head">
         <div>
           <h2>Governance</h2>
-          <p>Quality checks, model metrics, and simulation boundaries.</p>
+          <p>Data checks, model results and the limits of the synthetic data.</p>
         </div>
       </div>
       <div class="grid two">
