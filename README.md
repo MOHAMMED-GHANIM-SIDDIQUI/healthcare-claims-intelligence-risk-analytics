@@ -1,3 +1,5 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/MOHAMMED-GHANIM-SIDDIQUI/main/assets/health-dark.svg"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/MOHAMMED-GHANIM-SIDDIQUI/main/assets/health-light.svg" width="100%" alt="Healthcare claims"></picture>
+
 # Healthcare Claims Intelligence & Risk Analytics Platform
 ### A Medicare-style payer analytics command center for cost, utilization, risk, readmissions, provider outliers, and FWA review
 
