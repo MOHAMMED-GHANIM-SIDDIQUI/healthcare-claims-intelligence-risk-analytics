@@ -85,7 +85,13 @@ healthcare-claims-intelligence-risk-analytics/
 |   |-- test_pipeline.py
 |
 |-- docs/
-|   |-- Healthcare_Claims_Intelligence_Project_Blueprint.md
+|   |-- architecture.md
+|   |-- custom_data_guide.md
+|   |-- dashboard_spec.md
+|   |-- data_dictionary.md
+|   |-- data_sources.md
+|   |-- kpi_dictionary.md
+|   |-- model_cards.md
 |
 |-- data/
 |   |-- raw/
